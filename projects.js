@@ -141,7 +141,7 @@ const projectData = {
         description: `
         <div class="detailed-description">
             <h4>🎯 Project Overview</h4>
-            <p>A stunning, interactive portfolio website featuring a space-themed design with cutting-edge web technologies and immersive user experience.</p>
+            <p>A stunning, interactive portfolio website featuring a modern tech design with cutting-edge web technologies and immersive user experience.</p>
             
             <h4>🔧 Key Features</h4>
             <ul>
@@ -149,7 +149,7 @@ const projectData = {
                 <li><strong>Custom Animations:</strong> Smooth transitions, particle effects, and interactive elements</li>
                 <li><strong>Dark/Light Mode:</strong> Dynamic theme switching with smooth transitions</li>
                 <li><strong>Robot Assistant:</strong> Interactive AI companion with contextual tooltips</li>
-                <li><strong>Modern UI/UX:</strong> Clean, intuitive interface with space-gaming aesthetics</li>
+                <li><strong>Modern UI/UX:</strong> Clean, intuitive interface with contemporary tech aesthetics</li>
             </ul>
             
             <h4>⚡ Technical Implementation</h4>

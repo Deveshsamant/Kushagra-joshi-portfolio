@@ -330,7 +330,7 @@ app.get('/api/projects', (req, res) => {
             {
                 id: 3,
                 title: 'Portfolio Website',
-                description: 'Responsive portfolio website with space theme, custom animations, and interactive elements.',
+                description: 'Responsive portfolio website with modern tech theme, custom animations, and interactive elements.',
                 image: 'web.jpg',
                 category: 'Web Development',
                 tech: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express'],

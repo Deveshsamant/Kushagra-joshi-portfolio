@@ -92,7 +92,7 @@ function displaySuccessMessage() {
     console.log('   Username: admin');
     console.log('   Password: space2024');
     console.log('\n📚 Documentation: README.md');
-    console.log('\n🌟 Enjoy exploring the digital cosmos!');
+    console.log('\n🌟 Enjoy exploring the portfolio!');
 }
 
 // Main installation process

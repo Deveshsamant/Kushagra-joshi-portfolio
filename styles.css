@@ -107,8 +107,8 @@ body {
     letter-spacing: -0.01em;
 }
 
-/* ===== ENHANCED COSMIC LOADER ===== */
-.cosmic-loader {
+/* ===== TECH INNOVATION LOADER ===== */
+.tech-loader {
     position: fixed;
     top: 0;
     left: 0;
@@ -123,63 +123,77 @@ body {
     transition: opacity 0.5s ease, visibility 0.5s ease;
 }
 
-.cosmic-loader.hidden {
+.tech-loader.hidden {
     opacity: 0;
     visibility: hidden;
 }
 
-.warp-tunnel {
+.code-matrix {
     position: absolute;
     width: 100%;
     height: 100%;
-    perspective: 1000px;
     overflow: hidden;
+    opacity: 0.3;
 }
 
-.stars {
+.matrix-line {
     position: absolute;
     width: 2px;
-    height: 2px;
-    background: var(--accent-primary);
-    border-radius: 50%;
-    animation: warp 2s linear infinite;
-    box-shadow: 0 0 6px var(--accent-primary);
+    height: 100%;
+    background: linear-gradient(to bottom, 
+        transparent 0%, 
+        var(--accent-primary) 20%, 
+        var(--design-primary) 50%, 
+        var(--ai-primary) 80%, 
+        transparent 100%);
+    animation: matrixRain 4s linear infinite;
 }
 
-.stars:nth-child(1) {
-    top: 20%;
-    left: 20%;
+.matrix-line:nth-child(1) {
+    left: 10%;
     animation-delay: 0s;
-    animation-duration: 2s;
-    background: var(--accent-primary);
-    box-shadow: 0 0 6px var(--accent-primary);
+    background: linear-gradient(to bottom, 
+        transparent 0%, var(--accent-primary) 50%, transparent 100%);
 }
 
-.stars:nth-child(2) {
-    top: 40%;
-    left: 60%;
-    animation-delay: 0.5s;
-    animation-duration: 2.5s;
-    background: var(--design-primary);
-    box-shadow: 0 0 6px var(--design-primary);
-}
-
-.stars:nth-child(3) {
-    top: 60%;
+.matrix-line:nth-child(2) {
     left: 30%;
     animation-delay: 1s;
-    animation-duration: 3s;
-    background: var(--ai-primary);
-    box-shadow: 0 0 6px var(--ai-primary);
+    background: linear-gradient(to bottom, 
+        transparent 0%, var(--design-primary) 50%, transparent 100%);
 }
 
-@keyframes warp {
+.matrix-line:nth-child(3) {
+    left: 50%;
+    animation-delay: 2s;
+    background: linear-gradient(to bottom, 
+        transparent 0%, var(--ai-primary) 50%, transparent 100%);
+}
+
+.matrix-line:nth-child(4) {
+    left: 70%;
+    animation-delay: 0.5s;
+    background: linear-gradient(to bottom, 
+        transparent 0%, var(--accent-primary) 50%, transparent 100%);
+}
+
+.matrix-line:nth-child(5) {
+    left: 90%;
+    animation-delay: 1.5s;
+    background: linear-gradient(to bottom, 
+        transparent 0%, var(--design-primary) 50%, transparent 100%);
+}
+
+@keyframes matrixRain {
     0% {
-        transform: translateZ(0) scale(0);
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    50% {
         opacity: 1;
     }
     100% {
-        transform: translateZ(1000px) scale(1);
+        transform: translateY(100vh);
         opacity: 0;
     }
 }
@@ -237,8 +251,8 @@ body {
     100% { width: 100%; }
 }
 
-/* ===== GAMING ICONS ANIMATION ===== */
-.gaming-icons {
+/* ===== TECH ICONS ANIMATION ===== */
+.tech-icons {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -248,44 +262,42 @@ body {
     pointer-events: none;
 }
 
-.gaming-icon {
+.tech-icon {
     position: absolute;
     top: 50%;
     left: 50%;
-    width: 30px;
-    height: 30px;
+    width: 40px;
+    height: 40px;
     display: flex;
     align-items: center;
     justify-content: center;
-    animation: floatOrbit 3s linear infinite;
+    animation: techOrbit 3s linear infinite;
     animation-delay: var(--delay);
     transform-origin: 0 0;
 }
 
-.gaming-icon i {
-    font-size: 18px;
+.tech-icon i {
+    font-size: 20px;
+    filter: drop-shadow(0 0 10px currentColor);
+    animation: techPulse 2s ease-in-out infinite alternate;
+}
+
+/* Code Icons - Blue Theme */
+.tech-icon.code i {
     color: var(--accent-primary);
-    filter: drop-shadow(0 0 8px var(--accent-primary));
-    animation: iconGlow 1.5s ease-in-out infinite alternate;
 }
 
-/* Different colors for different gaming icons */
-.gaming-icon.rocket i {
-    color: #ff6b6b;
-    filter: drop-shadow(0 0 10px #ff6b6b);
+/* Design Icons - Purple Theme */
+.tech-icon.design i {
+    color: var(--design-primary);
 }
 
-.gaming-icon.console i {
-    color: #4ecdc4;
-    filter: drop-shadow(0 0 10px #4ecdc4);
+/* AI Icons - Cyan Theme */
+.tech-icon.ai i {
+    color: var(--ai-primary);
 }
 
-.gaming-icon.laptop i {
-    color: #ffe66d;
-    filter: drop-shadow(0 0 10px #ffe66d);
-}
-
-@keyframes floatOrbit {
+@keyframes techOrbit {
     0% {
         transform: translate(-50%, -50%) rotate(0deg) translateX(var(--orbit)) rotate(0deg) scale(0.8);
         opacity: 0;
@@ -304,13 +316,13 @@ body {
     }
 }
 
-@keyframes iconGlow {
+@keyframes techPulse {
     0% {
         transform: scale(1);
         opacity: 0.8;
     }
     50% {
-        transform: scale(1.1);
+        transform: scale(1.2);
         opacity: 1;
     }
     100% {

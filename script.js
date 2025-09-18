@@ -10,36 +10,37 @@ let typewriterSpeed = 100;
 const typewriterPhrases = [
     "Full Stack Developer",
     "Machine Learning Engineer", 
-    "Space Explorer",
-    "Gaming Enthusiast",
+    "AI/ML Engineer",
     "Tech Innovator",
-    "Code Warrior"
+    "Software Architect",
+    "Code Craftsman"
 ];
 
 // Tooltip messages for different elements
 const tooltipMessages = {
     'nav-link': {
-        'Home': 'Welcome to my cosmic journey!',
-        'About': 'Learn about my space exploration mission',
+        'Home': 'Welcome to my innovation journey!',
+        'About': 'Learn about my technology and innovation journey',
         'Projects': 'Discover my digital creations and innovations',
-        'Blog': 'Read my space logs and tech insights',
-        'Contact': 'Reach out to this space explorer'
+        'Research': 'Explore my AI/ML research and publications',
+        'Blog': 'Read my tech insights and development stories',
+        'Contact': 'Connect with this technology enthusiast'
     },
     'tech-item': {
         'C++': 'My first programming language - the foundation of my coding journey',
         'Python': 'My go-to for AI, automation, and data science adventures',
         'React': 'Building dynamic and interactive user interfaces',
-        'Node.js': 'Powering the backend universe with JavaScript',
+        'Node.js': 'Powering the backend with JavaScript',
         'ML': 'Teaching computers to think and learn from data'
     },
-    'btn-primary': 'Download my mission report and technical specifications',
+    'btn-primary': 'Download my professional profile and technical specifications',
     'btn-secondary': 'Explore more about my journey and achievements',
-    'profile-card': 'This is me - your friendly neighborhood space explorer!',
-    'social-links': 'Connect with me across the digital universe'
+    'profile-card': 'This is me - your technology innovation partner!',
+    'social-links': 'Connect with me across the digital landscape'
 };
 
 // ===== DOM ELEMENTS =====
-const cosmicLoader = document.getElementById('cosmic-loader');
+const techLoader = document.getElementById('tech-loader');
 const customCursor = document.getElementById('custom-cursor');
 const robotAssistant = document.getElementById('robot-assistant');
 const tooltip = document.getElementById('tooltip');
@@ -91,14 +92,15 @@ function updateThemeIcon() {
 
 // ===== LOADER ANIMATION =====
 function initializeLoader() {
-    if (!cosmicLoader) return;
+    if (!techLoader) return;
     
-    // Simple typing animation
+    // Enhanced typing animation for Tech themes
     const typingText = document.getElementById('typing-text');
     if (typingText) {
         const loaderTexts = [
-            'Booting Portfolio.exe...',
-            'Loading digital cosmos...'
+            'Compiling Code...',
+            'Rendering Design...',
+            'Training AI Models...'
         ];
         
         let textIndex = 0;
@@ -110,7 +112,7 @@ function initializeLoader() {
             if (charIndex <= currentText.length) {
                 typingText.textContent = currentText.substring(0, charIndex);
                 charIndex++;
-                setTimeout(typeLoaderText, 60); // Faster typing
+                setTimeout(typeLoaderText, 25); // Even faster typing for 3-second duration
             } else {
                 // Move to next text after a short pause
                 setTimeout(() => {
@@ -118,14 +120,14 @@ function initializeLoader() {
                     charIndex = 0;
                     
                     if (textIndex < loaderTexts.length) {
-                        setTimeout(typeLoaderText, 200);
+                        setTimeout(typeLoaderText, 150); // Very short pause between texts
                     } else {
                         // Finished all texts, hide loader soon
                         setTimeout(() => {
                             hideLoader();
-                        }, 200);
+                        }, 200); // Quick final pause
                     }
-                }, 400);
+                }, 250); // Quick pause after each text
             }
         }
         
@@ -134,10 +136,10 @@ function initializeLoader() {
 }
 
 function hideLoader() {
-    if (cosmicLoader) {
-        cosmicLoader.classList.add('hidden');
+    if (techLoader) {
+        techLoader.classList.add('hidden');
         setTimeout(() => {
-            cosmicLoader.style.display = 'none';
+            techLoader.style.display = 'none';
             isLoaderVisible = false;
         }, 500);
     }
@@ -211,7 +213,7 @@ function initializeRobotAssistant() {
         const messages = [
             'Hello! I\'m your AI assistant!',
             'Hover over elements to learn more!',
-            'Welcome to the digital cosmos!',
+            'Welcome to the tech world!',
             'Ready to explore? Let\'s go!',
             'I\'m here to help you navigate!'
         ];
@@ -488,7 +490,7 @@ if (themeToggle) {
     themeToggle.addEventListener('click', toggleTheme);
 }
 
-// Initialize gaming effects
+// Initialize tech effects
 document.addEventListener('DOMContentLoaded', () => {
     initializeGamingEffects();
     createParticles();
