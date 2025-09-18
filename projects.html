@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Kushagra Joshi | Code • Design • AI Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div id="custom-cursor" class="custom-cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+    </div>
+
+    <!-- Robot Assistant -->
+    <div id="robot-assistant" class="robot-assistant">
+        <div class="robot-body">
+            <div class="robot-head">
+                <div class="robot-eyes">
+                    <div class="eye left-eye"></div>
+                    <div class="eye right-eye"></div>
+                </div>
+            </div>
+        </div>
+        <div class="tooltip" id="tooltip">
+            <div class="tooltip-content">
+                <span class="tooltip-text">Explore my Code • Design • AI creations!</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-container">
+        <div class="nav-brand">
+            <span class="brand-text">KJ</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link" data-tooltip="Home - Code • Design • AI expertise hub">Home</a>
+            <a href="about.html" class="nav-link" data-tooltip="About - My technology & innovation story">About</a>
+            <a href="projects.html" class="nav-link active" data-tooltip="Projects - Code, Design & AI solutions">Projects</a>
+            <a href="certifications.html" class="nav-link" data-tooltip="Certifications - Professional achievements">Certifications</a>
+            <a href="contact.html" class="nav-link" data-tooltip="Contact - Let's create something amazing">Contact</a>
+        </div>
+        <div class="theme-toggle">
+            <button id="theme-toggle" class="theme-btn" data-tooltip="Toggle between light and dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="projects-hero">
+        <div class="starfield">
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-main">Code • Design • AI Solutions</span>
+                    <span class="title-subtitle">Innovation Through Technology</span>
+                </h1>
+                <p class="hero-description">
+                    Welcome to my innovation showcase! Here you'll find projects that demonstrate the 
+                    powerful intersection of clean code architecture, thoughtful design, and intelligent AI. 
+                    Each solution represents my commitment to creating technology that is not only functional 
+                    but also beautifully designed and intelligently enhanced.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Categories -->
+    <section class="project-categories">
+        <div class="container">
+            <div class="category-filters">
+                <button class="filter-btn active" data-filter="all" data-tooltip="Show all projects">
+                    <i class="fas fa-th"></i>
+                    All Projects
+                </button>
+                <button class="filter-btn" data-filter="code" data-tooltip="Clean code and architecture">
+                    <i class="fas fa-code"></i>
+                    Clean Code
+                </button>
+                <button class="filter-btn" data-filter="design" data-tooltip="UI/UX and responsive design">
+                    <i class="fas fa-palette"></i>
+                    Design
+                </button>
+                <button class="filter-btn" data-filter="ai" data-tooltip="AI and machine learning projects">
+                    <i class="fas fa-brain"></i>
+                    AI & ML
+                </button>
+                <button class="filter-btn" data-filter="fullstack" data-tooltip="Full-stack web applications">
+                    <i class="fas fa-laptop-code"></i>
+                    Full Stack
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-grid-section">
+        <div class="container">
+            <div class="projects-grid">
+                <!-- Virtual Try-On System Project -->
+                <div class="project-card" data-category="ai design" data-tooltip="AI-powered virtual fashion with intuitive design">
+                    <div class="project-image">
+                        <div class="project-placeholder ai-project">
+                            <div class="project-icon-stack">
+                                <i class="fas fa-tshirt"></i>
+                                <i class="fas fa-brain ai-overlay"></i>
+                            </div>
+                            <div class="project-bg-pattern"></div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="action-btn" onclick="openProjectModal('virtual-tryon')" data-tooltip="View details">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="https://github.com/kushagragrt/Virtual-Try-On" target="_blank" class="action-btn" data-tooltip="View code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <button class="action-btn" onclick="showComingSoon()" data-tooltip="Demo coming soon">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">
+                            <i class="fas fa-brain"></i>
+                            AI • Design Innovation
+                        </div>
+                        <h3 class="project-title">Virtual Try-On System</h3>
+                        <p class="project-description">
+                            Intelligent fashion visualization combining AI-powered GANs with user-centered design. 
+                            Features clean code architecture, intuitive interface design, and advanced deep learning 
+                            to revolutionize online shopping experiences.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Deep Learning</span>
+                            <span class="tech-tag">UI/UX</span>
+                            <span class="tech-tag">GANs</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-palette"></i>
+                                <span>Design-First</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-brain"></i>
+                                <span>AI-Powered</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GPT Model Generator Project -->
+                <div class="project-card" data-category="ai code" data-tooltip="Creative AI with clean architecture">
+                    <div class="project-image">
+                        <div class="project-placeholder nlp-project">
+                            <div class="project-icon-stack">
+                                <i class="fas fa-quote-right"></i>
+                                <i class="fas fa-robot ai-overlay"></i>
+                            </div>
+                            <div class="project-bg-pattern"></div>
+                            <div class="code-lines">
+                                <div class="code-line"></div>
+                                <div class="code-line"></div>
+                                <div class="code-line"></div>
+                            </div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="action-btn" onclick="openProjectModal('gpt-shakespeare')" data-tooltip="View details">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="https://github.com/kushagragrt/LLM" target="_blank" class="action-btn" data-tooltip="View code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <button class="action-btn" onclick="showComingSoon()" data-tooltip="Demo coming soon">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">
+                            <i class="fas fa-code"></i>
+                            Code • AI Excellence
+                        </div>
+                        <h3 class="project-title">Shakespeare GPT Model</h3>
+                        <p class="project-description">
+                            Elegant natural language generation system built with clean Python architecture. 
+                            Demonstrates advanced AI capabilities through well-structured code, achieving 
+                            high accuracy in creative text generation with maintainable design patterns.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Clean Code</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Architecture</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-code-branch"></i>
+                                <span>Clean Code</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-brain"></i>
+                                <span>AI Innovation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Online Voting System Project -->
+                <div class="project-card" data-category="fullstack design" data-tooltip="Secure system with intuitive design">
+                    <div class="project-image">
+                        <div class="project-placeholder voting-project">
+                            <div class="project-icon-stack">
+                                <i class="fas fa-vote-yea"></i>
+                                <i class="fas fa-shield-alt security-overlay"></i>
+                            </div>
+                            <div class="project-bg-pattern"></div>
+                            <div class="voting-elements">
+                                <div class="ballot-box"></div>
+                                <div class="vote-counter">100%</div>
+                            </div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="action-btn" onclick="openProjectModal('voting-system')" data-tooltip="View details">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="https://github.com/kushagragrt/Online_Voting_System" target="_blank" class="action-btn" data-tooltip="View code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <button class="action-btn" onclick="showComingSoon()" data-tooltip="Demo coming soon">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">
+                            <i class="fas fa-laptop-code"></i>
+                            Full Stack • Design
+                        </div>
+                        <h3 class="project-title">Online Voting System</h3>
+                        <p class="project-description">
+                            Comprehensive voting platform showcasing full-stack development with security-first design. 
+                            Features responsive UI/UX, robust backend architecture, and seamless user experience 
+                            with enterprise-grade security implementations.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Responsive Design</span>
+                            <span class="tech-tag">Security</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Secure</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="project-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Project Details</h2>
+                <button class="modal-close" onclick="closeProjectModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Project Image">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-category" id="modalCategory">
+                        <i class="fas fa-code"></i>
+                        <span>Category</span>
+                    </div>
+                    <p id="modalDescription">Project description will appear here.</p>
+                    <div class="modal-tech" id="modalTech">
+                        <!-- Technology tags will be inserted here -->
+                    </div>
+                    <div class="modal-stats" id="modalStats">
+                        <!-- Project stats will be inserted here -->
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#" id="modalGithub" class="btn-secondary" target="_blank">
+                    <i class="fab fa-github"></i>
+                    View Code
+                </a>
+                <a href="#" id="modalDemo" class="btn-primary" target="_blank">
+                    <i class="fas fa-external-link-alt"></i>
+                    Live Demo
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Coming Soon Modal -->
+    <div id="comingSoonModal" class="coming-soon-modal">
+        <div class="modal-content">
+            <div class="coming-soon-icon">
+                <i class="fas fa-rocket"></i>
+            </div>
+            <h2>Coming Soon!</h2>
+            <p>This project is currently under development. Stay tuned for updates!</p>
+            <button class="btn-primary" onclick="closeComingSoon()">
+                <i class="fas fa-check"></i>
+                Got it!
+            </button>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Innovate Together?</h2>
+                <p>Let's combine Code, Design, and AI to create exceptional solutions!</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-primary" data-tooltip="Start our collaboration">
+                        <i class="fas fa-envelope"></i>
+                        Let's Create
+                    </a>
+                    <a href="https://github.com/kushagragrt" target="_blank" class="btn-secondary" data-tooltip="Explore my code">
+                        <i class="fab fa-github"></i>
+                        View Code
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Kushagra Joshi. Building intelligent systems that shape the future of technology.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/kushagragrt" target="_blank" data-tooltip="GitHub - My code repository">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/kushagra-j-71608a298/" target="_blank" data-tooltip="LinkedIn - Professional network">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:kushagra.1300@gmail.com" data-tooltip="Email - Send me a message">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://leetcode.com/u/kushagragrt/" target="_blank" data-tooltip="LeetCode - My coding challenges">
+                        <i class="fas fa-code"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="projects.js"></script>
+</body>
+</html>

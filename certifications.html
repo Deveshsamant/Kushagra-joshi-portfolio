@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications - Kushagra Joshi | Code • Design • AI Expertise Validation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="certifications.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div id="custom-cursor" class="custom-cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+    </div>
+
+    <!-- Robot Assistant -->
+    <div id="robot-assistant" class="robot-assistant">
+        <div class="robot-body">
+            <div class="robot-head">
+                <div class="robot-eyes">
+                    <div class="eye left-eye"></div>
+                    <div class="eye right-eye"></div>
+                </div>
+            </div>
+        </div>
+        <div class="tooltip" id="tooltip">
+            <div class="tooltip-content">
+                <span class="tooltip-text">Explore my Code • Design • AI credentials!</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-container">
+        <div class="nav-brand">
+            <span class="brand-text">KJ</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link" data-tooltip="Home - Code • Design • AI expertise hub">Home</a>
+            <a href="about.html" class="nav-link" data-tooltip="About - My technology & innovation story">About</a>
+            <a href="projects.html" class="nav-link" data-tooltip="Projects - Code, Design & AI solutions">Projects</a>
+            <a href="certifications.html" class="nav-link active" data-tooltip="Certifications - Professional achievements">Certifications</a>
+            <a href="contact.html" class="nav-link" data-tooltip="Contact - Let's create something amazing">Contact</a>
+        </div>
+        <div class="theme-toggle">
+            <button id="theme-toggle" class="theme-btn" data-tooltip="Toggle between light and dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="certifications-hero">
+        <div class="starfield">
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-main">Professional Excellence</span>
+                    <span class="title-subtitle">Code • Design • AI Certifications</span>
+                </h1>
+                <p class="hero-description">
+                    Welcome to my certification showcase! These credentials represent my commitment to excellence 
+                    in the intersection of clean code development, thoughtful design principles, and artificial intelligence. 
+                    Each certificate validates my expertise in creating solutions that combine technical proficiency 
+                    with design thinking and AI innovation.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Content -->
+    <section class="certifications-content">
+        <div class="container">
+            <!-- Certification Categories -->
+            <div class="certification-filters">
+                <button class="filter-btn active" data-filter="all" data-tooltip="Show all certifications">
+                    <i class="fas fa-th"></i>
+                    All Certifications
+                </button>
+                <button class="filter-btn" data-filter="code" data-tooltip="Programming and architecture">
+                    <i class="fas fa-code"></i>
+                    Code & Architecture
+                </button>
+                <button class="filter-btn" data-filter="design" data-tooltip="Design and user experience">
+                    <i class="fas fa-palette"></i>
+                    Design & UX
+                </button>
+                <button class="filter-btn" data-filter="ai" data-tooltip="AI and machine learning">
+                    <i class="fas fa-brain"></i>
+                    AI & ML
+                </button>
+                <button class="filter-btn" data-filter="data" data-tooltip="Data science and analytics">
+                    <i class="fas fa-chart-line"></i>
+                    Data Science
+                </button>
+            </div>
+
+            <!-- Certifications Grid -->
+            <div class="certifications-grid" id="certificationsGrid">
+                <!-- IBM Python for Data Science Certification -->
+                <div class="certification-card" data-category="code data ai" data-tooltip="IBM & Coursera Python certification">
+                    <div class="cert-image">
+                        <img src="datascience.jpg" alt="Python for Data Science Certification">
+                        <div class="cert-overlay">
+                            <div class="cert-actions">
+                                <button class="action-btn" onclick="openCertModal('python-ibm')" data-tooltip="View details">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="https://coursera.org/share/066efb8834c076d5ef480dcea6b7adee" target="_blank" class="action-btn" data-tooltip="Verify online">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="python-ibm.pdf" target="_blank" class="action-btn" data-tooltip="Download PDF">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cert-content">
+                        <div class="cert-category">
+                            <i class="fas fa-code"></i>
+                            Code • AI Development
+                        </div>
+                        <h3 class="cert-title">Python for Data Science, AI & Development</h3>
+                        <p class="cert-issuer">IBM & Coursera</p>
+                        <p class="cert-description">
+                            Comprehensive certification covering clean Python coding practices, AI/ML library mastery, 
+                            and data science fundamentals. Demonstrates expertise in writing maintainable code 
+                            for intelligent systems and data-driven applications.
+                        </p>
+                        <div class="cert-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Clean Code</span>
+                            <span class="tech-tag">AI/ML</span>
+                            <span class="tech-tag">Data Science</span>
+                        </div>
+                        <div class="cert-stats">
+                            <div class="stat">
+                                <i class="fas fa-calendar"></i>
+                                <span>2024</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>30+ Hours</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IBM Databases and SQL Certification -->
+                <div class="certification-card" data-category="code data" data-tooltip="IBM SQL and Database certification">
+                    <div class="cert-image">
+                        <img src="sql.jpg" alt="Databases and SQL Certification">
+                        <div class="cert-overlay">
+                            <div class="cert-actions">
+                                <button class="action-btn" onclick="openCertModal('sql-ibm')" data-tooltip="View details">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="https://coursera.org/share/34bf495dd6e52c78c7c51dbdf153762b" target="_blank" class="action-btn" data-tooltip="Verify online">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="sql-ibm.pdf" target="_blank" class="action-btn" data-tooltip="Download PDF">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cert-content">
+                        <div class="cert-category">
+                            <i class="fas fa-database"></i>
+                            Code • Data Architecture
+                        </div>
+                        <h3 class="cert-title">Databases and SQL for Data Science with Python</h3>
+                        <p class="cert-issuer">IBM & Coursera</p>
+                        <p class="cert-description">
+                            Advanced database design and SQL optimization certification with Python integration. 
+                            Covers clean database architecture, efficient query design, and scalable data solutions 
+                            for modern applications.
+                        </p>
+                        <div class="cert-tech">
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Database Design</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Architecture</span>
+                        </div>
+                        <div class="cert-stats">
+                            <div class="stat">
+                                <i class="fas fa-calendar"></i>
+                                <span>2024</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>25+ Hours</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Python Data Analysis Certification -->
+                <div class="certification-card" data-category="data design" data-tooltip="Coursera Python data analysis course">
+                    <div class="cert-image">
+                        <img src="dataanalytics.jpg" alt="Python Data Analysis Certification">
+                        <div class="cert-overlay">
+                            <div class="cert-actions">
+                                <button class="action-btn" onclick="openCertModal('python-analysis')" data-tooltip="View details">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <a href="https://coursera.org/share/2095506ab1b3e8cd3601d217ef1aa628" target="_blank" class="action-btn" data-tooltip="Verify online">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="python-analysis.pdf" target="_blank" class="action-btn" data-tooltip="Download PDF">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cert-content">
+                        <div class="cert-category">
+                            <i class="fas fa-chart-line"></i>
+                            Data • Design Visualization
+                        </div>
+                        <h3 class="cert-title">Python for Data Analysis: Pandas & NumPy</h3>
+                        <p class="cert-issuer">Coursera</p>
+                        <p class="cert-description">
+                            Specialized certification in data manipulation and visualization design. Focuses on creating 
+                            clear, insightful data presentations that combine analytical rigor with user-friendly 
+                            visual design principles.
+                        </p>
+                        <div class="cert-tech">
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Data Visualization</span>
+                            <span class="tech-tag">Design</span>
+                            <span class="tech-tag">Analytics</span>
+                        </div>
+                        <div class="cert-stats">
+                            <div class="stat">
+                                <i class="fas fa-calendar"></i>
+                                <span>2024</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>20+ Hours</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certification Modal -->
+    <div id="certModal" class="cert-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Certification Details</h2>
+                <button class="modal-close" onclick="closeCertModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Certification Image">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-category" id="modalCategory">
+                        <i class="fas fa-certificate"></i>
+                        <span>Category</span>
+                    </div>
+                    <div class="modal-issuer" id="modalIssuer">Issuer</div>
+                    <p id="modalDescription">Certification description will appear here.</p>
+                    <div class="modal-tech" id="modalTech">
+                        <!-- Technology tags will be inserted here -->
+                    </div>
+                    <div class="modal-stats" id="modalStats">
+                        <!-- Certification stats will be inserted here -->
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#" id="modalVerify" class="btn-secondary" target="_blank">
+                    <i class="fas fa-external-link-alt"></i>
+                    Verify Online
+                </a>
+                <a href="#" id="modalDownload" class="btn-primary" target="_blank">
+                    <i class="fas fa-download"></i>
+                    Download PDF
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Coming Soon Modal -->
+    <div id="comingSoonModal" class="coming-soon-modal">
+        <div class="modal-content">
+            <div class="coming-soon-icon">
+                <i class="fas fa-rocket"></i>
+            </div>
+            <h2>Coming Soon!</h2>
+            <p>This certification is currently in progress. Stay tuned for updates!</p>
+            <button class="btn-primary" onclick="closeComingSoon()">
+                <i class="fas fa-check"></i>
+                Got it!
+            </button>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Interested in My Code • Design • AI Expertise?</h2>
+                <p>Let's discuss how my interdisciplinary skills can enhance your projects!</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-primary" data-tooltip="Start our collaboration">
+                        <i class="fas fa-envelope"></i>
+                        Let's Collaborate
+                    </a>
+                    <a href="projects.html" class="btn-secondary" data-tooltip="See expertise in action">
+                        <i class="fas fa-eye"></i>
+                        View Solutions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Kushagra Joshi. Building intelligent systems that shape the future of technology.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/kushagragrt" target="_blank" data-tooltip="GitHub - My code repository">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/kushagra-j-71608a298/" target="_blank" data-tooltip="LinkedIn - Professional network">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:kushagra.1300@gmail.com" data-tooltip="Email - Send me a message">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://leetcode.com/u/kushagragrt/" target="_blank" data-tooltip="LeetCode - My coding challenges">
+                        <i class="fas fa-code"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="certifications.js"></script>
+</body>
+</html>

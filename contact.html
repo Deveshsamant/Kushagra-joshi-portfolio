@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Kushagra Joshi | Let's Create Code • Design • AI Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="textarea-fix.css">
+<style>/* URGENT TEXTAREA FIX */ #message,textarea[name="message"],.form-group textarea{letter-spacing:normal!important;word-spacing:normal!important;text-transform:none!important;white-space:normal!important;font-feature-settings:normal!important;font-variant:normal!important;}</style></head>
+<body>
+    <!-- Custom Cursor -->
+    <div id="custom-cursor" class="custom-cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+    </div>
+
+    <!-- Robot Assistant -->
+    <div id="robot-assistant" class="robot-assistant">
+        <div class="robot-body">
+            <div class="robot-head">
+                <div class="robot-eyes">
+                    <div class="eye left-eye"></div>
+                    <div class="eye right-eye"></div>
+                </div>
+            </div>
+        </div>
+        <div class="tooltip" id="tooltip">
+            <div class="tooltip-content">
+                <span class="tooltip-text">Let's innovate with Code • Design • AI!</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-container">
+        <div class="nav-brand">
+            <span class="brand-text">KJ</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link" data-tooltip="Home - Code • Design • AI expertise hub">Home</a>
+            <a href="about.html" class="nav-link" data-tooltip="About - My technology & innovation story">About</a>
+            <a href="projects.html" class="nav-link" data-tooltip="Projects - Code, Design & AI solutions">Projects</a>
+            <a href="certifications.html" class="nav-link" data-tooltip="Certifications - Professional achievements">Certifications</a>
+            <a href="contact.html" class="nav-link active" data-tooltip="Contact - Let's create something amazing">Contact</a>
+        </div>
+        <div class="theme-toggle">
+            <button id="theme-toggle" class="theme-btn" data-tooltip="Toggle between light and dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="starfield">
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-main">Let's Innovate Together</span>
+                    <span class="title-subtitle">Code • Design • AI Collaboration</span>
+                </h1>
+                <p class="hero-description">
+                    Ready to create something extraordinary? Whether you're looking for clean code architecture, 
+                    thoughtful design solutions, or intelligent AI systems, I'm here to help bring your vision to life. 
+                    Let's combine our expertise to build technology that's not only functional but beautifully designed 
+                    and intelligently enhanced.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-content">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <div class="form-container">
+                        <h2 class="section-title">Start a Conversation</h2>
+                        <p class="section-description">
+                            Have an idea that needs Code, Design, and AI expertise? Want to collaborate on innovative projects? 
+                            Or just want to discuss the intersection of technology and creativity? Let's connect!
+                        </p>
+                        
+                        <form id="contactForm" class="contact-form" action="https://formsubmit.co/kushagra.1300@gmail.com" method="POST" target="_blank">
+                            <!-- FormSubmit.co Configuration -->
+                            <input type="hidden" name="_subject" value="New Contact Form Submission from Portfolio - Kushagra Joshi">
+                            <input type="hidden" name="_next" value="https://formsubmit.co/thankyou.html">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="hidden" name="_template" value="table">
+                            <input type="hidden" name="_autoresponse" value="Thank you for contacting Kushagra Joshi! Your message has been received and I'll get back to you as soon as possible.">
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name</label>
+                                    <input type="text" id="firstName" name="firstName" required data-tooltip="Your first name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name</label>
+                                    <input type="text" id="lastName" name="lastName" required data-tooltip="Your last name">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required data-tooltip="Your email address">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <select id="subject" name="subject" required data-tooltip="What's this about?">
+                                    <option value="">Select a subject</option>
+                                    <option value="code-architecture">Code Architecture</option>
+                                    <option value="design-consultation">Design Consultation</option>
+                                    <option value="ai-development">AI Development</option>
+                                    <option value="collaboration">Full Stack Collaboration</option>
+                                    <option value="research">Research Partnership</option>
+                                    <option value="other">Other Innovation</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="6" required data-tooltip="Tell me what's on your mind" placeholder="Write your message here" style="all: unset !important; display: block !important; width: 100% !important; min-height: 120px !important; padding: 12px !important; background-color: #1a1a2e !important; border: 1px solid rgba(0, 212, 255, 0.3) !important; border-radius: 8px !important; color: #ffffff !important; font-family: 'Exo 2', sans-serif !important; font-size: 16px !important; line-height: 1.5 !important; white-space: pre-wrap !important; word-spacing: 0 !important; letter-spacing: 0 !important; text-transform: none !important; cursor: text !important; resize: vertical !important; box-sizing: border-box !important; outline: none !important;"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn-primary submit-btn" data-tooltip="Send your message">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-section">
+                    <h2 class="section-title">Connect & Collaborate</h2>
+                    <p class="section-description">
+                        Prefer different ways to connect? Here are all the platforms where we can discuss 
+                        Code, Design, AI, and everything in between.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method" data-tooltip="Send me an email">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Email</h3>
+                                <p>kushagra.1300@gmail.com</p>
+                                <a href="mailto:kushagra.1300@gmail.com" class="method-link">Send Email</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method" data-tooltip="Connect on LinkedIn">
+                            <div class="method-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>LinkedIn</h3>
+                                <p>Professional Network</p>
+                                <a href="https://linkedin.com/in/kushagra-j-71608a298/" target="_blank" class="method-link">Connect</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method" data-tooltip="Check out my code">
+                            <div class="method-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>GitHub</h3>
+                                <p>Code Repository</p>
+                                <a href="https://github.com/kushagragrt" target="_blank" class="method-link">View Profile</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method" data-tooltip="Check out my coding challenges">
+                            <div class="method-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>LeetCode</h3>
+                                <p>Coding Challenges</p>
+                                <a href="https://leetcode.com/u/kushagragrt/" target="_blank" class="method-link">View Profile</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method" data-tooltip="Read my research publication">
+                            <div class="method-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>IEEE Publication</h3>
+                                <p>Research Paper</p>
+                                <a href="https://ieeexplore.ieee.org/document/10531578" target="_blank" class="method-link">Read Paper</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method" data-tooltip="View my certifications">
+                            <div class="method-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Coursera Profile</h3>
+                                <p>Professional Certifications</p>
+                                <a href="https://coursera.org/share/066efb8834c076d5ef480dcea6b7adee" target="_blank" class="method-link">View Certificates</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Stats -->
+                    <div class="quick-stats">
+                        <h3>Quick Stats</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number">24/7</div>
+                                <div class="stat-label">Response Time</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">Response Rate</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">∞</div>
+                                <div class="stat-label">Enthusiasm</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location-section">
+        <div class="container">
+            <h2 class="section-title">My Location</h2>
+            <p class="section-description">
+                Based in the beautiful city of Dehradun, India, with experience working on global AI projects like CONA Invoice Data Extraction!
+            </p>
+            
+            <div class="location-info">
+                <div class="location-details">
+                    <div class="location-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Current Location</h4>
+                            <p>Dehradun, Uttarakhand, India</p>
+                        </div>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-university"></i>
+                        <div>
+                            <h4>University</h4>
+                            <p>Graphic Era Hill University</p>
+                        </div>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Time Zone</h4>
+                            <p>IST (UTC+5:30)</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-placeholder">
+                    <i class="fas fa-map"></i>
+                    <p>Interactive Map Coming Soon</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Code • Design • AI Questions</h2>
+            <p class="section-description">
+                Got questions about my approach to combining code, design, and AI? Here are some insights into my methodology.
+            </p>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What's your approach to Code • Design • AI integration?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I believe in the synergy of clean code architecture, user-centered design, and intelligent AI. My projects combine best coding practices with thoughtful UX/UI design and cutting-edge AI capabilities to create solutions that are technically robust, visually appealing, and intelligently enhanced.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do you ensure both technical excellence and great design?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I follow a holistic development approach that prioritizes clean code principles, responsive design patterns, and user experience from day one. Every project starts with understanding user needs, then architecting scalable code solutions, and finally enhancing with AI capabilities where beneficial.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can you help with existing projects that need AI integration?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! I specialize in enhancing existing applications with AI capabilities while maintaining clean code standards and improving user experience. From document processing to predictive analytics, I can help integrate intelligent features seamlessly.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you provide ongoing support and maintenance?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! I believe in long-term partnerships. I provide comprehensive documentation, code that's easy to maintain, and ongoing support to ensure your solutions continue to evolve with your needs and the latest technology trends.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What makes your development approach unique?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>My unique strength lies in bridging three critical areas: writing clean, scalable code; creating intuitive, responsive designs; and implementing intelligent AI solutions. This interdisciplinary approach ensures solutions that are not just functional, but exceptional in every aspect.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Build Something Amazing?</h2>
+                <p>Let's combine Code, Design, and AI to create solutions that truly make a difference!</p>
+                <div class="cta-buttons">
+                    <a href="#contactForm" class="btn-primary" data-tooltip="Let's start creating">
+                        <i class="fas fa-rocket"></i>
+                        Start Innovation
+                    </a>
+                    <a href="projects.html" class="btn-secondary" data-tooltip="See Code • Design • AI in action">
+                        <i class="fas fa-eye"></i>
+                        View My Solutions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Kushagra Joshi. Building intelligent systems that shape the future of technology.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/kushagragrt" target="_blank" data-tooltip="GitHub - My code repository">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/kushagra-j-71608a298/" target="_blank" data-tooltip="LinkedIn - Professional network">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:kushagra.1300@gmail.com" data-tooltip="Email - Send me a message">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://leetcode.com/u/kushagragrt/" target="_blank" data-tooltip="LeetCode - My coding challenges">
+                        <i class="fas fa-code"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="success-modal">
+        <div class="modal-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Message Sent Successfully!</h2>
+            <p>Thank you for reaching out! I'll get back to you as soon as possible.</p>
+            <button class="btn-primary" onclick="closeSuccessModal()">
+                <i class="fas fa-check"></i>
+                Got it!
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+    <script src="textarea-fix.js"></script>
+    
+    <!-- Fix for contact form issues -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Fix textarea spacing issues - COMPREHENSIVE FIX
+            const textarea = document.getElementById('message');
+            if (textarea) {
+                // Reset all text formatting properties
+                textarea.style.letterSpacing = 'normal';
+                textarea.style.wordSpacing = 'normal';
+                textarea.style.textTransform = 'none';
+                textarea.style.whiteSpace = 'normal';
+                textarea.style.fontFeatureSettings = 'normal';
+                textarea.style.fontVariant = 'normal';
+                textarea.style.textRendering = 'auto';
+                
+                // Additional event listeners to maintain normal behavior
+                textarea.addEventListener('input', function(e) {
+                    // Ensure the value maintains normal spacing
+                    const value = e.target.value;
+                    if (value !== e.target.value) {
+                        e.target.value = value;
+                    }
+                });
+                
+                // Override any CSS that might interfere
+                textarea.addEventListener('focus', function() {
+                    this.style.letterSpacing = 'normal';
+                    this.style.wordSpacing = 'normal';
+                    this.style.textTransform = 'none';
+                    this.style.whiteSpace = 'normal';
+                });
+                
+
+            }
+            
+            // Ensure form submits properly to FormSubmit.co
+            const form = document.getElementById('contactForm');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    console.log('📧 Form submitting to FormSubmit.co for kushagra.1300@gmail.com');
+                    
+                    // Show loading state
+                    const submitBtn = form.querySelector('.submit-btn');
+                    if (submitBtn) {
+                        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+                        submitBtn.disabled = true;
+                    }
+                    
+                    // Don't prevent default - let FormSubmit.co handle it
+                    // The form will submit naturally and email will be sent
+                });
+            }
+        });
+    </script>
+</body>
+</html>

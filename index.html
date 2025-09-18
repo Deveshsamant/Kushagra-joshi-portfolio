@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kushagra Joshi - Code • Design • AI Expert</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="image-fallback.css">
+</head>
+<body>
+    <!-- Cosmic Loader -->
+    <div id="cosmic-loader" class="cosmic-loader">
+        <div class="warp-tunnel">
+            <div class="stars"></div>
+            <div class="stars"></div>
+            <div class="stars"></div>
+        </div>
+        
+        <!-- Tech Icons Animation -->
+        <div class="tech-icons">
+            <!-- Code Icons -->
+            <div class="tech-icon code" style="--delay: 0s; --orbit: 150px;">
+                <i class="fas fa-code"></i>
+            </div>
+            <div class="tech-icon code" style="--delay: 1s; --orbit: 180px;">
+                <i class="fab fa-python"></i>
+            </div>
+            
+            <!-- Design Icons -->
+            <div class="tech-icon design" style="--delay: 0.5s; --orbit: 200px;">
+                <i class="fas fa-palette"></i>
+            </div>
+            <div class="tech-icon design" style="--delay: 1.5s; --orbit: 120px;">
+                <i class="fas fa-drafting-compass"></i>
+            </div>
+            
+            <!-- AI Icons -->
+            <div class="tech-icon ai" style="--delay: 0.3s; --orbit: 170px;">
+                <i class="fas fa-brain"></i>
+            </div>
+            <div class="tech-icon ai" style="--delay: 1.3s; --orbit: 220px;">
+                <i class="fas fa-robot"></i>
+            </div>
+        </div>
+        
+        <div class="loader-content">
+            <div class="terminal-text">
+                <span class="terminal-prompt">$</span>
+                <span class="typing-text" id="typing-text">Initializing Code • Design • AI...</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor" class="custom-cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+    </div>
+
+    <!-- Robot Assistant -->
+    <div id="robot-assistant" class="robot-assistant">
+        <div class="robot-body">
+            <div class="robot-head">
+                <div class="robot-eyes">
+                    <div class="eye left-eye"></div>
+                    <div class="eye right-eye"></div>
+                </div>
+            </div>
+        </div>
+        <div class="tooltip" id="tooltip">
+            <div class="tooltip-content">
+                <span class="tooltip-text">Welcome to my Code • Design • AI space!</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-container">
+        <div class="nav-brand">
+            <span class="brand-text">KJ</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active" data-tooltip="Home - Code • Design • AI expertise hub">Home</a>
+            <a href="about.html" class="nav-link" data-tooltip="About - My journey in technology and innovation">About</a>
+            <a href="projects.html" class="nav-link" data-tooltip="Projects - Code, Design & AI solutions">Projects</a>
+            <a href="certifications.html" class="nav-link" data-tooltip="Certifications - Professional achievements">Certifications</a>
+            <a href="contact.html" class="nav-link" data-tooltip="Contact - Let's create something amazing">Contact</a>
+        </div>
+        <div class="theme-toggle">
+            <button id="theme-toggle" class="theme-btn" data-tooltip="Toggle between light and dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="starfield">
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Kushagra Joshi</span>
+                    <span class="title-subtitle">Code • Design • AI Expert</span>
+                </h1>
+                <div class="typewriter-container">
+                    <span class="typewriter-text" id="typewriter"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+                <p class="hero-description">
+                    Innovative technologist specializing in the intersection of Code, Design, and AI. Associate AI/ML Engineer 
+                    with expertise in creating elegant, intelligent solutions that combine clean code architecture, 
+                    user-centered design, and cutting-edge artificial intelligence to solve complex challenges.
+                </p>
+                
+                <div class="tech-stack">
+                    <div class="tech-item" data-tooltip="Python - Expert in AI/ML development">
+                        <i class="devicon-python-plain"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="tech-item" data-tooltip="Java - Strong programming foundation">
+                        <i class="devicon-java-plain"></i>
+                        <span>Java</span>
+                    </div>
+                    <div class="tech-item" data-tooltip="TensorFlow - Deep learning framework">
+                        <i class="fas fa-brain"></i>
+                        <span>TensorFlow</span>
+                    </div>
+                    <div class="tech-item" data-tooltip="JavaScript - Full-stack web development">
+                        <i class="devicon-javascript-plain"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="tech-item" data-tooltip="Azure - Cloud computing and AI services">
+                        <i class="fas fa-cloud"></i>
+                        <span>Azure</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <button class="btn-primary" onclick="window.open('resume.pdf', '_blank')" data-tooltip="Download my professional profile">
+                        <i class="fas fa-download"></i>
+                        Download Resume
+                    </button>
+                    <button class="btn-secondary" onclick="scrollToSection('about')" data-tooltip="Explore my Code • Design • AI expertise">
+                        <i class="fas fa-arrow-down"></i>
+                        Explore More
+                    </button>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="profile-container">
+                    <div class="profile-card">
+                        <div class="profile-image">
+                            <img src="myphoto.jpg" alt="Kushagra Joshi - AI/ML Engineer">
+                        </div>
+                        <div class="profile-glow"></div>
+                    </div>
+                    <div class="social-links-container">
+                        <!-- GitHub -->
+                        <a href="https://github.com/kushagragrt" target="_blank" class="social-link social-github" data-tooltip="GitHub - My code repository">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        
+                        <!-- LinkedIn -->
+                        <a href="https://linkedin.com/in/kushagra-j-71608a298/" target="_blank" class="social-link social-linkedin" data-tooltip="LinkedIn - Professional network">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        
+                        <!-- Email -->
+                        <a href="mailto:kushagra.1300@gmail.com" class="social-link social-email" data-tooltip="Email - Send me a message">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        
+                        <!-- LeetCode -->
+                        <a href="https://leetcode.com/u/kushagragrt/" target="_blank" class="social-link social-instagram" data-tooltip="LeetCode - My coding challenges">
+                            <i class="fas fa-code"></i>
+                        </a>
+                        
+                        <!-- IEEE Publication -->
+                        <a href="https://ieeexplore.ieee.org/document/10531578" target="_blank" class="social-link social-twitter" data-tooltip="IEEE - Research publication">
+                            <i class="fas fa-file-alt"></i>
+                        </a>
+                        
+                        <!-- Coursera Profile -->
+                        <a href="https://coursera.org/share/066efb8834c076d5ef480dcea6b7adee" target="_blank" class="social-link social-whatsapp" data-tooltip="Coursera - My certifications">
+                            <i class="fas fa-graduation-cap"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Code • Design • AI Showcase Section -->
+    <section id="tech-showcase" class="tech-showcase">
+        <div class="container">
+            <h2 class="section-title">Code • Design • AI</h2>
+            <div class="showcase-content">
+                <!-- Code Zone -->
+                <div class="code-zone">
+                    <div class="zone-header">
+                        <div class="zone-icon code-icon-header">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Clean Code</h3>
+                        <p class="zone-subtitle">Building scalable, maintainable systems</p>
+                    </div>
+                    
+                    <!-- Tech Stack Display -->
+                    <div class="tech-stack-card">
+                        <div class="stack-header">
+                            <div class="stack-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <span class="stack-text">TECH STACK</span>
+                        </div>
+                        <div class="stack-technologies">
+                            <div class="tech-badge python">
+                                <i class="fab fa-python"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="tech-badge javascript">
+                                <i class="fab fa-js-square"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="tech-badge java">
+                                <i class="fab fa-java"></i>
+                                <span>Java</span>
+                            </div>
+                            <div class="tech-badge react">
+                                <i class="fab fa-react"></i>
+                                <span>React</span>
+                            </div>
+                        </div>
+                        <div class="experience-bar">
+                            <div class="experience-fill"></div>
+                            <span class="experience-text">Code Architect</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Code Stats -->
+                    <div class="code-stats">
+                        <div class="stat-code">
+                            <div class="stat-icon"><i class="fas fa-code-branch"></i></div>
+                            <div class="stat-value">Clean</div>
+                            <div class="stat-label">Code</div>
+                        </div>
+                        <div class="stat-code">
+                            <div class="stat-icon"><i class="fas fa-cogs"></i></div>
+                            <div class="stat-value">Scalable</div>
+                            <div class="stat-label">Systems</div>
+                        </div>
+                        <div class="stat-code">
+                            <div class="stat-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div class="stat-value">Secure</div>
+                            <div class="stat-label">Solutions</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Center Animation -->
+                <div class="center-animation">
+                    <div class="code-terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="btn-close"></span>
+                                <span class="btn-minimize"></span>
+                                <span class="btn-maximize"></span>
+                            </div>
+                            <div class="terminal-title">kushagra@innovation:~$</div>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="code-line">
+                                <span class="prompt">$</span>
+                                <span class="command typing-command">./deploy_innovation.sh</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="output">Initializing Code • Design • AI...</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="output success">✓ Clean architecture loaded</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="output success">✓ Design systems activated</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="output success">✓ AI models deployed</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="output info">Ready to innovate!</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="prompt">$</span>
+                                <span class="cursor-blink">_</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Tech Elements -->
+                    <div class="floating-elements">
+                        <div class="floating-icon tech-icon" style="--delay: 0s; --duration: 3s;">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <div class="floating-icon tech-icon" style="--delay: 1s; --duration: 4s;">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="floating-icon tech-icon" style="--delay: 2s; --duration: 3.5s;">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="floating-icon tech-icon" style="--delay: 0.5s; --duration: 4.5s;">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="floating-icon tech-icon" style="--delay: 1.5s; --duration: 3.2s;">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="floating-icon tech-icon" style="--delay: 2.5s; --duration: 4.2s;">
+                            <i class="fas fa-drafting-compass"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Design Zone -->
+                <div class="design-zone">
+                    <div class="zone-header">
+                        <div class="zone-icon design-icon-header">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>User-Centered Design</h3>
+                        <p class="zone-subtitle">Creating intuitive experiences</p>
+                    </div>
+                    
+                    <!-- Design Skills Matrix -->
+                    <div class="design-matrix">
+                        <div class="matrix-row">
+                            <div class="design-node active" data-skill="UX/UI">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                            <div class="design-node active" data-skill="Responsive">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="design-node" data-skill="Animation">
+                                <i class="fas fa-magic"></i>
+                            </div>
+                        </div>
+                        <div class="matrix-row">
+                            <div class="design-node active" data-skill="Figma">
+                                <i class="fab fa-figma"></i>
+                            </div>
+                            <div class="design-node" data-skill="Adobe">
+                                <i class="fab fa-adobe"></i>
+                            </div>
+                            <div class="design-node active" data-skill="CSS3">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Innovation Badge -->
+                    <div class="innovation-badge">
+                        <div class="badge-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="badge-text">
+                            <div class="badge-title">Innovation Focused!</div>
+                            <div class="badge-desc">Design • AI Integration</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Design Stats -->
+                    <div class="design-stats">
+                        <div class="stat-design">
+                            <div class="stat-icon"><i class="fas fa-paint-brush"></i></div>
+                            <div class="stat-value">User</div>
+                            <div class="stat-label">Focused</div>
+                        </div>
+                        <div class="stat-design">
+                            <div class="stat-icon"><i class="fas fa-mobile-alt"></i></div>
+                            <div class="stat-value">Responsive</div>
+                            <div class="stat-label">Design</div>
+                        </div>
+                        <div class="stat-design">
+                            <div class="stat-icon"><i class="fas fa-brain"></i></div>
+                            <div class="stat-value">AI</div>
+                            <div class="stat-label">Enhanced</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Kushagra Joshi. Building intelligent systems that shape the future of technology.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/kushagragrt" target="_blank" data-tooltip="GitHub - My code repository">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/kushagra-j-71608a298/" target="_blank" data-tooltip="LinkedIn - Professional network">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:kushagra.1300@gmail.com" data-tooltip="Email - Send me a message">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://leetcode.com/u/kushagragrt/" target="_blank" data-tooltip="LeetCode - My coding challenges">
+                        <i class="fas fa-code"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
